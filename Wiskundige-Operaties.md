@@ -3,12 +3,12 @@ Om programmacode leesbaar te maken kan je gebruik maken van commentaren. Dit zij
 
 Er zijn 2 manieren om commentaar te schrijven. De eerste is enkel een lijn, de andere plaatst een volledige alinea in commentaar.
 
-    `# dit is commentaar`
+    # dit is commentaar
 
 
-    `""" dit is ook`
+    """ dit is ook
 
-    `commentaar """`
+    commentaar """
 
 Waar gaan we commentaar gebruiken?
 
@@ -24,23 +24,23 @@ Waar gaan we commentaar gebruiken?
 
 * wat zijn de voorwaarden van het blok dat je gebruikt? Wanneer zou er wat moeten gebeuren?
 
-    `#vraag 2 getallen aan de gebruiker en zet deze meteen om naar een integer`
 
-    `getal_1 = int(input('geef het eerste getal in: '))`
+      #vraag 2 getallen aan de gebruiker en zet deze meteen om naar een integer`
 
-    `getal_2 = int(input('geef het tweede getal in: '))`
+      `getal_1 = int(input('geef het eerste getal in: '))`
 
-
-     `#ga na welk getal het grootste getal is (getal_1, getal_2)`
-
-     `if (getal_1>getal_2):`
-
-      `print(getal_1, ' is groter dan ', getal_2)`
+       `getal_2 = int(input('geef het tweede getal in: '))`
 
 
-     `else:`
+       `#ga na welk getal het grootste getal is (getal_1, getal_2)`
 
-       `print(getal_2, ' is groter dan ', getal_1)`
+       `if (getal_1>getal_2):`
+
+           `print(getal_1, ' is groter dan ', getal_2)`
+
+       `else:`
+
+           `print(getal_2, ' is groter dan ', getal_1)`
 
 # Optelling
 Om twee getallen op te tellen in python is het voldoende om de + operator te plaatsen tussen de twee getallen zoals je al kent vanuit wiskunde. Er moet natuurlijk een ruimte worden voorzien waarin het resultaat van deze bewerking wordt opgeslagen. Dit doen we in een variabele. Een programma dat de som van twee getallen berekent, zou er dan als volgt kunnen uitzien:
